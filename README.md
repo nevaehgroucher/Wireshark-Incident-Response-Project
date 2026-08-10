@@ -139,7 +139,8 @@ One of the observed DNS requests involved:
 ```text
 mesu.apple.com
 ```
-
+![DNS Traffic](dns-filter.png)
+![DNS Traffic](dns-filter.png)
 This domain is associated with Apple's software update infrastructure. The observation demonstrates how Wireshark can show which domains a system is attempting to resolve.
 
 ### Step 3: Analyze HTTP Traffic
@@ -161,6 +162,7 @@ ocsp.digicert.com
 This domain is associated with DigiCert's Online Certificate Status Protocol (OCSP) infrastructure, which is used to check certificate status.
 
 The observation demonstrates that network traffic that initially appears unfamiliar should be investigated before being classified as malicious.
+![DNS Traffic](http-digicert.png)
 
 ### Step 4: Analyze TLS Traffic
 
@@ -173,6 +175,7 @@ tls
 TLS traffic was identified in the capture.
 
 TLS is commonly used to encrypt network communications. Wireshark can still provide useful information about encrypted connections, even though the contents of encrypted communications are generally not visible without the appropriate decryption information.
+![DNS Traffic](tls-traffic.png)
 
 ### Findings
 
